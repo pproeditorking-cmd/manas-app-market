@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manas App Market - publish your app free</title>
+<meta name="description" content="Publish your Android app free. After a safety check it goes live within 2 to 3 days.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fdfbf9;color:#2a2230;line-height:1.5}
+.wrap{max-width:860px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:clamp(30px,7vw,48px);margin:0 0 4px;letter-spacing:-.02em}
+.fact{color:#6b6478;margin:0 0 12px}
+h2{font-size:clamp(20px,4.5vw,26px);margin:36px 0 12px}
+.stage{position:relative;height:280px;margin:18px 0;perspective:900px;overflow:hidden;border-radius:20px;background:linear-gradient(120deg,#fff3e0,#ffe0f0,#e6e0ff,#fff3e0);background-size:300% 300%;animation:grad 10s ease-in-out infinite;display:flex;align-items:center;justify-content:center}
+.cube{position:relative;width:110px;height:110px;transform-style:preserve-3d;animation:spin 14s linear infinite}
+.face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;color:#fff;border-radius:16px;box-shadow:inset 0 0 30px rgba(255,255,255,.35);opacity:.93}
+.f0{transform:translateZ(55px);background:#ff5f6d}.f1{transform:rotateY(90deg) translateZ(55px);background:#ffa534}.f2{transform:rotateY(180deg) translateZ(55px);background:#2dc98a}.f3{transform:rotateY(-90deg) translateZ(55px);background:#3b82f6}.f4{transform:rotateX(90deg) translateZ(55px);background:#8b5cf6}.f5{transform:rotateX(-90deg) translateZ(55px);background:#ec4899}
+@keyframes spin{from{transform:rotateX(-20deg) rotateY(0)}to{transform:rotateX(340deg) rotateY(360deg)}}
+@keyframes grad{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+.orbit{position:absolute;left:50%;top:50%;width:220px;height:220px;margin:-110px 0 0 -110px;border:2px dashed rgba(120,90,200,.35);border-radius:50%;transform:rotateX(70deg);animation:rot 9s linear infinite}
+.o2{transform:rotateX(70deg) rotateY(60deg);animation-duration:13s;animation-direction:reverse}
+@keyframes rot{to{rotate:360deg}}
+.phone{position:absolute;width:52px;height:94px;border-radius:12px;background:#1f2937;padding:5px;box-shadow:0 12px 24px rgba(0,0,0,.25);animation:fl 5s ease-in-out infinite}
+.phone span{display:block;height:100%;border-radius:8px;background:linear-gradient(160deg,#60a5fa,#a78bfa)}
+.p1{left:8%;top:60px}.p2{right:8%;top:80px;animation-direction:reverse}
+@keyframes fl{50%{translate:0 -16px}}
+.marquee{overflow:hidden;white-space:nowrap;border-radius:12px;background:#1f1b3a;color:#fff;padding:10px 0;margin-bottom:12px}
+.track{display:inline-flex;gap:28px;animation:slide 28s linear infinite}
+.track span{font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+@keyframes slide{to{transform:translateX(-50%)}}
+.bars{display:flex;gap:8px;align-items:flex-end;height:44px}
+.bars i{flex:1;height:100%;border-radius:6px 6px 0 0;background:linear-gradient(#a78bfa,#ff5f6d);transform-origin:bottom;animation:bar 1.6s ease-in-out infinite}
+@keyframes bar{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+.app{display:flex;gap:14px;align-items:center;padding:16px;border:1px solid #e6e0ee;border-radius:16px;background:#fff;transition:transform .3s,box-shadow .3s;text-decoration:none;color:inherit}
+.app:hover{transform:perspective(600px) rotateX(4deg) translateY(-3px);box-shadow:0 12px 24px rgba(80,50,140,.15)}
+.ico{flex:none;width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#8b5cf6,#ec4899);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:22px}
+.app b{display:block}.app small{color:#6b6478}
+.badge{margin-left:auto;font-size:12px;background:#f1ecff;color:#5b3fc4;border-radius:999px;padding:3px 10px}
+ol{padding-left:22px}li{margin:8px 0}
+.note{border-left:3px solid #c9bfe8;padding:6px 14px;margin-top:14px;background:#faf8ff}
+.ad{display:flex;flex-direction:column;gap:4px;padding:20px;border-radius:16px;border:1px dashed #b9b2d6;background:#faf8ff;animation:pulse 3s ease-in-out infinite}
+.ad span{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#7a6fa8}.ad em{font-style:normal;font-size:13px;color:#666}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(167,139,250,.18)}}
+.reveal{animation:up .8s ease both}@keyframes up{from{opacity:0;transform:translateY(18px)}}
+footer{margin-top:40px;color:#6b6478;font-size:13px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body><div class="wrap">
+<h1 class="reveal">Manas App Market</h1>
+<p class="fact">Free to publish</p>
+<p>Publish your Android app here at no cost. After a safety check, it goes live on the market within 2 to 3 days.</p>
+<div class="stage" aria-hidden="true"><div class="cube"><div class="face f0">Games</div><div class="face f1">Tools</div><div class="face f2">Music</div><div class="face f3">Study</div><div class="face f4">Video</div><div class="face f5">Social</div></div><div class="orbit"></div><div class="orbit o2"></div><div class="phone p1"><span></span></div><div class="phone p2"><span></span></div></div>
+<div class="marquee" aria-hidden="true"><div class="track" id="t"></div></div>
+<div class="bars" aria-hidden="true"><i></i><i style="animation-delay:.15s"></i><i style="animation-delay:.3s"></i><i style="animation-delay:.45s"></i><i style="animation-delay:.6s"></i><i style="animation-delay:.75s"></i><i style="animation-delay:.9s"></i></div>
+<h2>Apps on the market</h2>
+<a class="app reveal" href="https://appday.com/manas-jarvis"><div class="ico">M</div><div><b>Manas Jarvis</b><small>Voice AI assistant for Android. Early access beta, shows ads.</small></div><span class="badge">Beta</span></a>
+<h2>Publish your app free</h2>
+<ol><li>Send your app name, APK file or download link, icon and a short description.</li><li>We scan it for viruses and check it does what it says.</li><li>Within 2 to 3 days it appears on this market. No fee, ever.</li></ol>
+<div class="note"><b>Where to send it</b><br>Email your app name, APK or link, icon and description to <a href="mailto:pproeditorking@gmail.com">pproeditorking@gmail.com</a></div>
+<h2>Sponsored</h2>
+<div class="ad"><span>Ad space</span><b>Your app or brand here</b><em>Banner slot for sponsors.</em></div>
+<footer>Every app is checked before it is listed.</footer>
+</div>
+<script>var f=["Games","Tools","Music","Study","Video","Social"],h="";for(var i=0;i<4;i++)f.forEach(function(x){h+="<span>"+x+" \u2022 Free \u2022 Safe \u2022 Fast \u2022</span>"});document.getElementById("t").innerHTML=h;</script>
+</body></html>
